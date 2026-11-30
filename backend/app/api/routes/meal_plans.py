@@ -53,6 +53,7 @@ def generate_plan(
         weekly_budget_kzt=weekly_limit,
         days=payload.days,
         meals_per_day=current_user.meals_per_day,
+        household_size=current_user.household_size,
     )
 
     plan = MealPlan(
